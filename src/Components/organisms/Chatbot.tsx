@@ -14,11 +14,14 @@ import {
   CardFooter,
 } from "@/components/ui/card";
 
-async function sendMessage(content: string): Promise<string> {
+async function sendMessage(
+  content: string,
+  idempotencyKey: string,
+): Promise<string> {
   const response = await fetch("/api/chatbot", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ content }),
+    body: JSON.stringify({ content, idempotencyKey }),
   });
 
   const text = await response.text();
@@ -31,6 +34,7 @@ async function sendMessage(content: string): Promise<string> {
 }
 
 export function Chatbot() {
+  const [idempotencyKey] = useState(() => crypto.randomUUID());
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [draft, setDraft] = useState("");
   const [loading, setLoading] = useState(false);
@@ -49,7 +53,7 @@ export function Chatbot() {
     setLoading(true);
 
     try {
-      const reply = await sendMessage(content);
+      const reply = await sendMessage(content, idempotencyKey);
       const assistantMessage: ChatMessage = {
         id: crypto.randomUUID(),
         role: ROLES.ASSISTANT,
