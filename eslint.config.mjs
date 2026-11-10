@@ -11,7 +11,6 @@ const eslintConfig = defineConfig([
     "build/**",
     "coverage/**",
     "next-env.d.ts",
-    "optimistic-list-reducer.cjs",
     "src/Components/index.tsx",
   ]),
 ]);

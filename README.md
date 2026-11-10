@@ -16,8 +16,9 @@ More projects will land here over time.
 
 A minimal chat interface that sends messages to Anthropic’s API and renders replies in the browser.
 
-- **Stack:** Next.js (App Router), React, TypeScript, Tailwind CSS, shadcn/ui
-- **API:** `POST /api/chatbot` — accepts `{ content: string }`, returns plain-text assistant reply
+- **Stack:** Next.js (App Router), React, TypeScript, Tailwind CSS, shadcn/ui, Redis
+- **API:** `POST /api/chatbot` — accepts `{ content: string, idempotencyKey: string }`, returns plain-text assistant reply
+- **Conversation memory:** The client generates an idempotency key per chat session. Redis stores the full message history under that key and reloads it on each request.
 - **UI:** Atomic design under `src/Components` (atoms → molecules → organisms)
 
 ---
@@ -30,15 +31,18 @@ A minimal chat interface that sends messages to Anthropic’s API and renders re
 pnpm install
 ```
 
-2. Copy the example env file and add your Anthropic API key:
+2. Copy the example env file and add your keys:
 
 ```bash
 cp .env.example .env
 ```
 
-Set `ANTHROPIC_API_KEY` in `.env` to a key from [console.anthropic.com](https://console.anthropic.com/).
+Set `ANTHROPIC_API_KEY` in `.env` to a key from [console.anthropic.com](https://console.anthropic.com/).  
+Set `REDIS_URL` to your Redis connection string (default `redis://localhost:6379`).
 
-3. Start the dev server:
+3. Make sure Redis is running locally (or point `REDIS_URL` at a remote instance).
+
+4. Start the dev server:
 
 ```bash
 pnpm dev
@@ -61,3 +65,4 @@ Open [http://localhost:3000](http://localhost:3000).
 | Variable | Description |
 | -------- | ----------- |
 | `ANTHROPIC_API_KEY` | Anthropic API key used by `/api/chatbot` |
+| `REDIS_URL` | Redis connection URL used to persist chatbot conversations |
