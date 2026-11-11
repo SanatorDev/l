@@ -27,7 +27,7 @@ export function MessageBubble({ role, content }: MessageBubbleProps) {
         {isUser ? "You" : "Assistant"}
       </Text>
       <Text className="whitespace-pre-wrap text-sm leading-relaxed">
-        {content}
+        {content.length > 0 ? content : !isUser ? "…" : content}
       </Text>
     </div>
   );

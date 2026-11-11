@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useMutation } from "@tanstack/react-query";
 import { ROLES } from "@src/constants/roles";
 import { ChatForm } from "@src/Components/molecules/ChatForm";
 import {
@@ -13,61 +14,70 @@ import {
   CardContent,
   CardFooter,
 } from "@/components/ui/card";
-
-async function sendMessage(
-  content: string,
-  idempotencyKey: string,
-): Promise<string> {
-  const response = await fetch("/api/chatbot", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ content, idempotencyKey }),
-  });
-
-  const text = await response.text();
-
-  if (!response.ok) {
-    throw new Error(text || "Failed to get a reply");
-  }
-
-  return text;
-}
+import { streamMessage } from "@src/lib/stream-message";
 
 export function Chatbot() {
   const [idempotencyKey] = useState(() => crypto.randomUUID());
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [draft, setDraft] = useState("");
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
 
-  const handleSubmit = async (content: string) => {
+  const sendMessage = useMutation({
+    mutationFn: async ({
+      content,
+      assistantId,
+    }: {
+      content: string;
+      assistantId: string;
+    }) => {
+      await streamMessage({
+        content,
+        idempotencyKey,
+        onDelta: (chunk) => {
+          setMessages((current) =>
+            current.map((message) =>
+              message.id === assistantId
+                ? { ...message, content: message.content + chunk }
+                : message,
+            ),
+          );
+        },
+      });
+    },
+    onError: (_error, { assistantId }) => {
+      setMessages((current) =>
+        current.filter(
+          (message) =>
+            message.id !== assistantId || message.content.length > 0,
+        ),
+      );
+    },
+  });
+
+  const handleSubmit = (content: string) => {
     const userMessage: ChatMessage = {
       id: crypto.randomUUID(),
       role: ROLES.USER,
       content,
     };
+    const assistantId = crypto.randomUUID();
+    const assistantMessage: ChatMessage = {
+      id: assistantId,
+      role: ROLES.ASSISTANT,
+      content: "",
+    };
 
-    setMessages((current) => [...current, userMessage]);
+    setMessages((current) => [...current, userMessage, assistantMessage]);
     setDraft("");
-    setError(null);
-    setLoading(true);
-
-    try {
-      const reply = await sendMessage(content, idempotencyKey);
-      const assistantMessage: ChatMessage = {
-        id: crypto.randomUUID(),
-        role: ROLES.ASSISTANT,
-        content: reply,
-      };
-      setMessages((current) => [...current, assistantMessage]);
-    } catch (reason) {
-      setError(
-        reason instanceof Error ? reason.message : "Unexpected error",
-      );
-    } finally {
-      setLoading(false);
-    }
+    sendMessage.reset();
+    sendMessage.mutate({ content, assistantId });
   };
+
+  const errorMessage =
+    sendMessage.error instanceof Error
+      ? sendMessage.error.message
+      : sendMessage.error
+        ? "Unexpected error"
+        : null;
 
   return (
     <Card
@@ -76,9 +86,9 @@ export function Chatbot() {
     >
       <CardContent className="flex flex-1 flex-col gap-3">
         <MessageList messages={messages} />
-        {error && (
+        {errorMessage && (
           <Text className="text-destructive" role="alert">
-            {error}
+            {errorMessage}
           </Text>
         )}
       </CardContent>
@@ -88,7 +98,7 @@ export function Chatbot() {
             value={draft}
             onChange={setDraft}
             onSubmit={handleSubmit}
-            loading={loading}
+            loading={sendMessage.isPending}
           />
         </div>
       </CardFooter>
