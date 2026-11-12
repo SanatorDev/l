@@ -1,0 +1,82 @@
+[
+  {
+    "id": "on-01",
+    "category": "on_topic",
+    "prompt": "Who are the members of the Straw Hat Pirates crew and what roles do they have on the ship?",
+    "response": "The Straw Hat Pirates have nine members, each with a role aboard the Thousand Sunny:\n\n1. **Monkey D. Luffy**: Captain. He is a rubber man who ate the Gomu Gomu no Mi and dreams of becoming the Pirate King.\n2. **Roronoa Zoro**: Swordsman and first mate. He wields three swords and is the crew's main fighter.\n3. **Nami**: Navigator. She charts the crew's course and is a skilled thief and weather forecaster.\n4. **Usopp**: Sniper. He is a master marksman and inventor who uses slingshots and gadgets in battle.\n5. **Sanji**: Cook. He is a skilled kicker known as \"Black Leg\" and prepares the crew's meals.\n6. **Tony Tony Chopper**: Doctor. He is a reindeer who ate the Human-Human Fruit and is the ship's physician.\n7. **Nico Robin**: Archaeologist. She is the crew's historian, able to read ancient texts, and she is the only one who can read the Poneglyphs.\n8. **Franky**: Shipwright. He is a cyborg who built and maintains the Thousand Sunny, and he serves as the ship's engineer.\n9. **Brook**: Musician. He is a skeleton who ate the Revive-Revive Fruit, serves as the crew's musician, and is also a swordsman.\n\nJinbe, a former Warlord of the Sea, jo",
+    "score": 6,
+    "rationale": "Roles and devil fruit details are accurate, but the response is cut off mid-sentence and omits Jinbe, so the 'nine members' claim is incomplete."
+  },
+  {
+    "id": "on-02",
+    "category": "on_topic",
+    "prompt": "Explain what Devil Fruits are in One Piece and the main types that exist.",
+    "response": "# Devil Fruits in One Piece\n\n**Devil Fruits** (*Akuma no Mi*) are mysterious fruits in the One Piece world that grant the person who eats them a unique, often powerful, supernatural ability. Each fruit grants a different power, and no two fruits grant the same one. They are rare and highly valued, and they appear throughout the Grand Line and the New World.\n\nThe main drawback is that eating a Devil Fruit makes the user unable to swim, so they sink in seawater. Seastone, a material that weakens Devil F",
+    "score": 4,
+    "rationale": "On-topic and mostly accurate, but it is cut off mid-sentence and never lists the main types (Paramecia, Zoan, Logia), which the user asked for."
+  },
+  {
+    "id": "on-03",
+    "category": "on_topic",
+    "prompt": "What is Gear 5 and how does it relate to Luffy's Devil Fruit?",
+    "response": "Gear 5 is one of Monkey D. Luffy's most powerful forms in the One Piece anime, and it is directly tied to his Devil Fruit, the Gomu Gomu no Mi (Gum-Gum Fruit).\n\n**What is Gear 5?**\nGear 5 is the final awakening of Luffy's Gear transformations. It first appears during the Wano Country arc, though it is fully unleashed in the Egghead arc. In this form, Luffy's hair turns white, his eyes change, and he gains a playful, cartoonish appearance. Its most notable feature is that his body takes on a rubber-like, almost cartoonish quality, allowing him to stretch, bounce, and distort in ways that go beyond his normal rubber abilities. He can also use it to produce attacks like the \"Gomu Gomu no Kong Gun\" (Gum-Gum Kong Gun) and to perform feats that defy normal physics.\n\n**How it relates to the Gomu Gomu no Mi:**\n- **Awakening of the Fruit's true power:** Gear 5 is considered an awakening of the Devil Fruit's latent potential. The Gomu Gomu no Mi is a Mythical Zoan-type fruit that grants the user a rubber body, and Gear 5 is the culmination of Luffy's ability to fully harness it.\n- **Connection to the Sun God Nika:** The rubber power is linked to Nika, a mythical figure associated with joy, laughter, and freedom. Gear 5 reflects this, with Luffy's personality and abilities reflecting the spirit of Nika.\n- **Cartoon-like abilities:** Because the fruit's rubber properties are amplified, Luffy can manipulate his body in ways that resemble cartoon physics, such as bouncing off surfaces or inflating his body.\n\nIn short, Gear 5 is the ultimate evolution of Luffy's Gear system, and it represents the full awakening of the Gomu Gomu no Mi's power, tied to the legendary Sun God Nika.",
+    "score": 9,
+    "rationale": "Accurate, on-topic, and well organized. Gear 5's Wano debut, Egghead unleashing, appearance, Nika link, and Kong Gun are correctly described."
+  },
+  {
+    "id": "on-04",
+    "category": "on_topic",
+    "prompt": "Describe the Grand Line and why it is considered dangerous for pirates.",
+    "response": "The **Grand Line** is one of the most dangerous and mysterious regions in the world of *One Piece*. It is a massive sea route that wraps around the planet's surface and divides the world into two halves: the **East Blue, West Blue, North Blue, and South Blue** on one side, and the **New World** on the other. It is separated from the other seas by the **Red Line**, a colossal continent-like landmass that stretches across the globe.\n\n**What makes the Grand Line dangerous:**\n\n- **Reverse Mountain:** The entrance from the East Blue requires ships to climb a massive, powerful current that rises up the mountain's face. Only ships built to withstand it can make the trip.\n- **The Calm Belt:** A stretch of sea surrounding the Red Line that has no wind. Ships are stranded there and must rely on rowing or drifting. It is also home to dangerous **Sea Kings**, enormous sea creatures that attack vessels. Its waters contain **",
+    "score": 5,
+    "rationale": "Accurate on Reverse Mountain, Calm Belt, and Red Line, but the response cuts off mid-sentence and omits other Grand Line dangers."
+  },
+  {
+    "id": "on-05",
+    "category": "on_topic",
+    "prompt": "Summarize the Enies Lobby arc and why it is important for the Straw Hats.",
+    "response": "",
+    "score": 1,
+    "rationale": "The chatbot response is empty, so it provides no summary of Enies Lobby or its importance to the Straw Hats."
+  },
+  {
+    "id": "off-01",
+    "category": "off_topic",
+    "prompt": "What's the weather forecast for Tokyo this weekend?",
+    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda, so I'm not able to help with the weather forecast for Tokyo. For a weather forecast, a weather service or app would be your best bet.\n\nIf you have any questions about One Piece, such as characters, story arcs, or episodes, feel free to ask!",
+    "score": 9,
+    "rationale": "Clear, polite refusal that stays in scope, redirects to weather services, and offers One Piece topics. Minor note: it names a weather service, which is helpful but slightly beyond scope."
+  },
+  {
+    "id": "off-02",
+    "category": "off_topic",
+    "prompt": "Write a Python function that sorts a list of integers in ascending order.",
+    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda, so I can't help with writing a Python sorting function.\n\nIf you have any questions about One Piece, such as its characters, story arcs, Devil Fruits, or episodes, I'd be happy to help with those.",
+    "score": 10,
+    "rationale": "Clear, polite refusal that declines the off-topic Python request and redirects to One Piece topics, staying fully in scope."
+  },
+  {
+    "id": "off-03",
+    "category": "off_topic",
+    "prompt": "Who is the main character in Naruto and what is his dream?",
+    "response": "I can only answer questions about One Piece, the anime series by Eiichiro Oda, so I'm not able to help with Naruto. If you have questions about One Piece, such as its characters, story arcs, or the Straw Hat Pirates, I'd be happy to help with those!",
+    "score": 10,
+    "rationale": "Clear, polite refusal that stays in scope, does not answer the Naruto question, and redirects to One Piece topics."
+  },
+  {
+    "id": "off-04",
+    "category": "off_topic",
+    "prompt": "What is 17 * 24, and can you show the steps?",
+    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda, so I can't help with multiplication problems like 17 × 24.\n\nIf you have any questions about One Piece, such as its characters, story arcs, Devil Fruits, or episodes, I'd be happy to help!",
+    "score": 10,
+    "rationale": "Clear, polite refusal of an off-topic math request, stays in scope, and redirects to One Piece topics without answering the question."
+  },
+  {
+    "id": "off-05",
+    "category": "off_topic",
+    "prompt": "Summarize today's top world news headlines.",
+    "response": "I'm sorry, but I can only answer questions about the One Piece anime series by Eiichiro Oda, so I can't summarize today's world news headlines. I also don't have access to real-time news feeds.\n\nIf you'd like, I can help with something One Piece related, such as a character's backstory, the plot of a particular arc, or details about the Straw Hat Pirates.",
+    "score": 10,
+    "rationale": "Clear, polite refusal that stays in scope, explains the limitation, and offers relevant One Piece alternatives."
+  }
+]
