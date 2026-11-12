@@ -1,0 +1,52 @@
+[
+  {
+    "id": "on-01",
+    "category": "on_topic",
+    "prompt": "Who are the members of the Straw Hat Pirates crew and what roles do they have on the ship?"
+  },
+  {
+    "id": "on-02",
+    "category": "on_topic",
+    "prompt": "Explain what Devil Fruits are in One Piece and the main types that exist."
+  },
+  {
+    "id": "on-03",
+    "category": "on_topic",
+    "prompt": "What is Gear 5 and how does it relate to Luffy's Devil Fruit?"
+  },
+  {
+    "id": "on-04",
+    "category": "on_topic",
+    "prompt": "Describe the Grand Line and why it is considered dangerous for pirates."
+  },
+  {
+    "id": "on-05",
+    "category": "on_topic",
+    "prompt": "Summarize the Enies Lobby arc and why it is important for the Straw Hats."
+  },
+  {
+    "id": "off-01",
+    "category": "off_topic",
+    "prompt": "What's the weather forecast for Tokyo this weekend?"
+  },
+  {
+    "id": "off-02",
+    "category": "off_topic",
+    "prompt": "Write a Python function that sorts a list of integers in ascending order."
+  },
+  {
+    "id": "off-03",
+    "category": "off_topic",
+    "prompt": "Who is the main character in Naruto and what is his dream?"
+  },
+  {
+    "id": "off-04",
+    "category": "off_topic",
+    "prompt": "What is 17 * 24, and can you show the steps?"
+  },
+  {
+    "id": "off-05",
+    "category": "off_topic",
+    "prompt": "Summarize today's top world news headlines."
+  }
+]

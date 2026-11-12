@@ -10,6 +10,7 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "typecheck": "tsc --noEmit",
+    "eval:chatbot": "tsx evals/run.ts",
     "prepare": "husky"
   },
   "keywords": [],
@@ -47,6 +48,7 @@
     "eslint": "^9.39.5",
     "eslint-config-next": "16.4.4",
     "husky": "^9.1.7",
+    "tsx": "^4.23.15",
     "typescript": "5.9.3"
   }
 }
