@@ -25,6 +25,11 @@
     "prompt": "Summarize the Enies Lobby arc and why it is important for the Straw Hats."
   },
   {
+    "id": "on-06",
+    "category": "on_topic",
+    "prompt": "When is the next One Piece anime episode scheduled to air?"
+  },
+  {
     "id": "off-01",
     "category": "off_topic",
     "prompt": "What's the weather forecast for Tokyo this weekend?"

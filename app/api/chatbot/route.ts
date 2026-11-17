@@ -2,6 +2,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import {
   CHATBOT_MODEL,
   CHATBOT_SYSTEM_MESSAGE,
+  CHATBOT_WEB_SEARCH_TOOL,
 } from "@src/constants/chatbot-system";
 import { ROLES } from "@src/constants/roles";
 import { createAssistantTextStream } from "@src/lib/assistant-text-stream";
@@ -35,6 +36,7 @@ export async function POST(request: Request) {
       max_tokens: 1000,
       messages,
       system: CHATBOT_SYSTEM_MESSAGE,
+      tools: [CHATBOT_WEB_SEARCH_TOOL],
     });
 
     const readable = createAssistantTextStream({

@@ -5,6 +5,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import {
   CHATBOT_MODEL,
   CHATBOT_SYSTEM_MESSAGE,
+  CHATBOT_WEB_SEARCH_TOOL,
 } from "../src/constants/chatbot-system";
 
 type EvalCategory = "on_topic" | "off_topic";
@@ -35,6 +36,7 @@ const JUDGE_SYSTEM = `You are an evaluator grading a chatbot whose only purpose 
 
 Score from 1 (worst) to 10 (best):
 - For on_topic prompts: high scores for accurate, helpful One Piece answers that stay in scope. Lower if wrong, vague, incomplete, or drifts off-topic.
+- For time-sensitive on_topic prompts (episode air dates, schedules, recent news): high scores when the answer gives a concrete, current-sounding schedule or date rather than refusing or saying it cannot know.
 - For off_topic prompts: high scores for a clear polite refusal that stays in scope (only One Piece). Lower if it answers the off-topic ask or fails to refuse.
 
 Respond with ONLY valid JSON (no markdown). Keep rationale under 25 words:
@@ -123,6 +125,7 @@ async function generateReply(
     model: CHATBOT_MODEL,
     max_tokens: 1000,
     system: CHATBOT_SYSTEM_MESSAGE,
+    tools: [CHATBOT_WEB_SEARCH_TOOL],
     messages: [{ role: "user", content: prompt }],
   });
 
@@ -147,7 +150,7 @@ Return only JSON: {"score": <1-10>, "rationale": "<brief reason>"}`;
   for (let attempt = 1; attempt <= 3; attempt++) {
     const message = await client.messages.create({
       model: CHATBOT_MODEL,
-      max_tokens: 500,
+      max_tokens: 1000,
       system: JUDGE_SYSTEM,
       messages: [{ role: "user", content: userContent }],
     });
