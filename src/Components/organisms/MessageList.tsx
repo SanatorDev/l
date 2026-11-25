@@ -1,12 +1,14 @@
 import type { Role } from "@src/constants/roles";
 import { MessageBubble } from "@src/Components/molecules/MessageBubble";
 import { Text } from "@src/Components/atoms/Text";
+import type { ChatImagePayload } from "@src/lib/conversation";
 import { ScrollArea } from "@/components/ui/scroll-area";
 
 export type ChatMessage = {
   id: string;
   role: Role;
   content: string;
+  image?: ChatImagePayload;
 };
 
 type MessageListProps = {
@@ -30,6 +32,7 @@ export function MessageList({ messages }: MessageListProps) {
             key={message.id}
             role={message.role}
             content={message.content}
+            image={message.image}
           />
         ))}
       </div>

@@ -1,15 +1,69 @@
 import type { Role } from "@src/constants/roles";
 import { getRedisClient } from "@/lib/redis";
 
+export const IMAGE_MEDIA_TYPES = [
+  "image/jpeg",
+  "image/png",
+  "image/gif",
+  "image/webp",
+] as const;
+
+export type ImageMediaType = (typeof IMAGE_MEDIA_TYPES)[number];
+
+export type TextContentBlock = {
+  type: "text";
+  text: string;
+};
+
+export type ImageContentBlock = {
+  type: "image";
+  source: {
+    type: "base64";
+    media_type: ImageMediaType;
+    data: string;
+  };
+};
+
+export type MessageContent = string | Array<TextContentBlock | ImageContentBlock>;
+
 export type ConversationMessage = {
   role: Role;
-  content: string;
+  content: MessageContent;
+};
+
+export type ChatImagePayload = {
+  mediaType: ImageMediaType;
+  data: string;
 };
 
 const KEY_PREFIX = "conversation:";
 
 function conversationKey(idempotencyKey: string): string {
   return `${KEY_PREFIX}${idempotencyKey}`;
+}
+
+export function buildUserContent(
+  text: string,
+  image?: ChatImagePayload,
+): MessageContent {
+  if (!image) {
+    return text;
+  }
+
+  return [
+    {
+      type: "image",
+      source: {
+        type: "base64",
+        media_type: image.mediaType,
+        data: image.data,
+      },
+    },
+    {
+      type: "text",
+      text,
+    },
+  ];
 }
 
 export async function getConversation(

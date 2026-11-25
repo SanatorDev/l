@@ -1,9 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useMutation } from "@tanstack/react-query";
 import { ROLES } from "@src/constants/roles";
-import { ChatForm } from "@src/Components/molecules/ChatForm";
+import {
+  ChatForm,
+  type ChatFormSubmitValue,
+} from "@src/Components/molecules/ChatForm";
 import {
   MessageList,
   type ChatMessage,
@@ -14,23 +17,37 @@ import {
   CardContent,
   CardFooter,
 } from "@/components/ui/card";
+import type { ChatImagePayload } from "@src/lib/conversation";
 import { streamMessage } from "@src/lib/stream-message";
 
 export function Chatbot() {
   const [idempotencyKey] = useState(() => crypto.randomUUID());
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [draft, setDraft] = useState("");
+  const [draftImage, setDraftImage] = useState<ChatImagePayload | null>(null);
+  const [draftPreviewUrl, setDraftPreviewUrl] = useState<string | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (draftPreviewUrl) {
+        URL.revokeObjectURL(draftPreviewUrl);
+      }
+    };
+  }, [draftPreviewUrl]);
 
   const sendMessage = useMutation({
     mutationFn: async ({
       content,
+      image,
       assistantId,
     }: {
       content: string;
+      image?: ChatImagePayload;
       assistantId: string;
     }) => {
       await streamMessage({
         content,
+        image,
         idempotencyKey,
         onDelta: (chunk) => {
           setMessages((current) =>
@@ -53,11 +70,20 @@ export function Chatbot() {
     },
   });
 
-  const handleSubmit = (content: string) => {
+  const handleImageChange = (
+    image: ChatImagePayload | null,
+    previewUrl: string | null,
+  ) => {
+    setDraftImage(image);
+    setDraftPreviewUrl(previewUrl);
+  };
+
+  const handleSubmit = ({ content, image }: ChatFormSubmitValue) => {
     const userMessage: ChatMessage = {
       id: crypto.randomUUID(),
       role: ROLES.USER,
       content,
+      image,
     };
     const assistantId = crypto.randomUUID();
     const assistantMessage: ChatMessage = {
@@ -68,8 +94,13 @@ export function Chatbot() {
 
     setMessages((current) => [...current, userMessage, assistantMessage]);
     setDraft("");
+    if (draftPreviewUrl) {
+      URL.revokeObjectURL(draftPreviewUrl);
+    }
+    setDraftImage(null);
+    setDraftPreviewUrl(null);
     sendMessage.reset();
-    sendMessage.mutate({ content, assistantId });
+    sendMessage.mutate({ content, image, assistantId });
   };
 
   const errorMessage =
@@ -96,7 +127,10 @@ export function Chatbot() {
         <div className="w-full">
           <ChatForm
             value={draft}
+            image={draftImage}
+            imagePreviewUrl={draftPreviewUrl}
             onChange={setDraft}
+            onImageChange={handleImageChange}
             onSubmit={handleSubmit}
             loading={sendMessage.isPending}
           />

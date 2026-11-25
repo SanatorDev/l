@@ -1,5 +1,8 @@
+import type { ChatImagePayload } from "@src/lib/conversation";
+
 export type StreamMessageOptions = {
   content: string;
+  image?: ChatImagePayload;
   idempotencyKey: string;
   onDelta: (chunk: string) => void;
   signal?: AbortSignal;
@@ -7,6 +10,7 @@ export type StreamMessageOptions = {
 
 export async function streamMessage({
   content,
+  image,
   idempotencyKey,
   onDelta,
   signal,
@@ -14,7 +18,7 @@ export async function streamMessage({
   const response = await fetch("/api/chatbot", {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ content, idempotencyKey }),
+    body: JSON.stringify({ content, image, idempotencyKey }),
     signal,
   });
 

@@ -1,15 +1,20 @@
 import type { Role } from "@src/constants/roles";
 import { ROLES } from "@src/constants/roles";
 import { Text } from "@src/Components/atoms/Text";
+import type { ChatImagePayload } from "@src/lib/conversation";
 import { cn } from "@/lib/utils";
 
 type MessageBubbleProps = {
   role: Role;
   content: string;
+  image?: ChatImagePayload;
 };
 
-export function MessageBubble({ role, content }: MessageBubbleProps) {
+export function MessageBubble({ role, content, image }: MessageBubbleProps) {
   const isUser = role === ROLES.USER;
+  const imageSrc = image
+    ? `data:${image.mediaType};base64,${image.data}`
+    : null;
 
   return (
     <div
@@ -26,6 +31,14 @@ export function MessageBubble({ role, content }: MessageBubbleProps) {
       >
         {isUser ? "You" : "Assistant"}
       </Text>
+      {imageSrc && (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img
+          src={imageSrc}
+          alt="Uploaded"
+          className="mb-1 max-h-48 rounded-lg object-cover"
+        />
+      )}
       <Text className="whitespace-pre-wrap text-sm leading-relaxed">
         {content.length > 0 ? content : !isUser ? "…" : content}
       </Text>
