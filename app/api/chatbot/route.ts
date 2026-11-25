@@ -7,6 +7,7 @@ import {
 import { ROLES } from "@src/constants/roles";
 import { createAssistantTextStream } from "@src/lib/assistant-text-stream";
 import {
+  buildUserContent,
   getConversation,
   type ConversationMessage,
 } from "@src/lib/conversation";
@@ -21,12 +22,12 @@ export async function POST(request: Request) {
       return validated;
     }
 
-    const { content, idempotencyKey, apiKey } = validated;
+    const { content, image, idempotencyKey, apiKey } = validated;
 
     const conversation = await getConversation(idempotencyKey);
     const userMessage: ConversationMessage = {
       role: ROLES.USER,
-      content,
+      content: buildUserContent(content, image),
     };
     const messages = [...conversation, userMessage];
 

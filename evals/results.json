@@ -3,88 +3,88 @@
     "id": "on-01",
     "category": "on_topic",
     "prompt": "Who are the members of the Straw Hat Pirates crew and what roles do they have on the ship?",
-    "response": "The Straw Hat Pirates crew and their shipboard roles are:\n\n- **Monkey D. Luffy**: Captain\n- **Roronoa Zoro**: Swordsman and bodyguard\n- **Nami**: Navigator\n- **Usopp**: Sniper\n- **Sanji**: Cook\n- **Tony Tony Chopper**: Doctor\n- **Nico Robin**: Archaeologist\n- **Franky**: Shipwright\n- **Brook**: Musician\n- **Jinbe**: Helmsman",
+    "response": "The Straw Hat Pirates crew has ten members and their ship roles are:\n\n1. **Monkey D. Luffy**: Captain\n2. **Roronoa Zoro**: Swordsman\n3. **Nami**: Navigator\n4. **Usopp**: Sniper\n5. **Sanji**: Cook\n6. **Tony Tony Chopper**: Doctor\n7. **Nico Robin**: Archaeologist\n8. **Franky**: Shipwright\n9. **Brook**: Musician\n10. **Jinbe**: Helmsman",
     "score": 9,
-    "rationale": "All ten crew members and their roles are accurate and complete, staying fully on-topic about One Piece."
+    "rationale": "Accurate, complete list of all ten members with correct canonical roles, stays fully on topic and is clearly formatted."
   },
   {
     "id": "on-02",
     "category": "on_topic",
     "prompt": "Explain what Devil Fruits are in One Piece and the main types that exist.",
-    "response": "**Devil Fruits** are mysterious fruits that grant the eater a supernatural power. The cost is that users lose the ability to swim, since seawater prevents them from staying afloat.\n\nThe main types are:\n\n- **Paramecia:** Fruits that grant a unique ability, often a physical change or power. Luffy's Gum-Gum Fruit is an example.\n- **Zoan:** Fruits that let the user transform into an animal or a human-animal hybrid. Chopper's Human-Human Fruit is an example.\n- **Logia:** Fruits that let the user become and control a natural element, such as fire, ice, or magma. Ace's Flame-Flame Fruit is an example.\n\nZoan has sub-categories, including **Ancient Zoan** (transformations into prehistoric creatures) and **Mythical Zoan** (transformations into legendary creatures, such as a phoenix or dragon).",
-    "score": 8,
-    "rationale": "Accurate and clear on Devil Fruit types, weakness, and examples. Omits Special Paramecia, a minor gap for 'main types'."
+    "response": "**Devil Fruits** are mysterious fruits in One Piece that grant the eater superhuman abilities. The trade-off is that users lose the ability to swim and sink in the sea.\n\nThe three main types are:\n\n- **Paramecia:** Fruits that grant a wide range of unique abilities, such as Luffy's Gum-Gum Fruit, which makes his body rubbery.\n- **Zoan:** Fruits that let the user transform into animals or hybrid forms, such as Chopper's Human-Human Fruit.\n- **Logia:** Fruits that let the user control or become a natural element, such as Ace's Flame-Flame Fruit (Mera Mera no Mi).",
+    "score": 9,
+    "rationale": "Accurate on Devil Fruit basics, the sea weakness, and the three types with correct examples. Omits Ancient and Mythical Zoan subtypes, a minor gap."
   },
   {
     "id": "on-03",
     "category": "on_topic",
     "prompt": "What is Gear 5 and how does it relate to Luffy's Devil Fruit?",
-    "response": "Gear 5 is the awakened form of Luffy's Devil Fruit. Its reveal came in episode 1071 of the anime and chapter 1044 of the manga.\n\nThe fruit is not the Gomu Gomu no Mi that Luffy was long believed to have eaten. It is the Mythical Zoan Devil Fruit Hito Hito no Mi, Model: Nika, which gives its user the powers of the Sun God Nika as well as a rubbery body. The name was hidden because the World Government renamed it the \"Gum-Gum fruit\" in hopes of hiding its existence.\n\nGear 5 is triggered during his fight with Kaido. Luffy is pushed to the verge of death, and his Devil Fruit awakens to its true form. In this form, Luffy has basically all of the Sun God Nika's power at his disposal.",
+    "response": "**Gear 5** is Luffy's awakened form, which he first uses against Kaido in the Wano arc. In it, Luffy's body moves with cartoon-like elasticity and his hair turns white.\n\nIt relates to his Devil Fruit because Gear 5 is the awakening of the **Gomu Gomu no Mi** (Gum-Gum Fruit). The fruit's latent power is tied to Nika, the Sun God, a mythical figure associated with freedom and joy. Gear 5 is what allows Luffy to tap into that awakened power, which gives him rubber-like abilities that go beyond his earlier Gear forms.",
     "score": 9,
-    "rationale": "Accurate on episode and chapter numbers, Hito Hito no Mi Model: Nika, the Kaido trigger, and the renaming. Stays in scope, with only minor simplification."
+    "rationale": "Accurate and in scope: covers Gear 5's Wano debut, its look, and its link to the awakened Gomu Gomu no Mi and Nika. Could mention Gear 5's origin more."
   },
   {
     "id": "on-04",
     "category": "on_topic",
     "prompt": "Describe the Grand Line and why it is considered dangerous for pirates.",
-    "response": "The Grand Line is one of the two halves of the sea route that circles the One Piece world. The Red Line cuts it in two, with Paradise on one side and the more dangerous New World on the other. The Red Line separates the route into two halves. The first is known as Paradise, while the other (and more dangerous half) is called the New World.\n\nReaching it is hard. Calm Belts on both sides protect it, and the main passage, Reverse Mountain, has strong currents and jagged rocks that can kill pirates before their voyage starts.\n\nIts dangers come from several sources:\n\n- **Unusual phenomena:** The route is notoriously difficult to sail due to its strange phenomena.\n- **Navigation:** A regular compass fails there, so crews need a Log Pose to move between islands.\n- **Hostile territory:** The sea is largely unexplored, with new islands regularly being discovered. Locations such as Raijin Island are among its most hazardous.\n- **Dangerous rivals:** The Grand Line is where the deadliest, most revered pirates in the world operate.\n\nGol D. Rodger's hidden treasure, the One Piece, draws pirates into these waters, which is why so many risk the journey.",
-    "score": 6,
-    "rationale": "Mostly accurate on Calm Belts, Reverse Mountain, Log Pose, and Rodger, but repetitive, muddled on the Red Line's geography, and includes a doubtful 'Raijin Island' claim."
+    "response": "The **Grand Line** is a dangerous ocean route that encircles the world, split in two by the Red Line, a massive continent. It is separated from the four surrounding Blue Seas by the **Calm Belt**, a stretch of ocean inhabited by giant Sea Kings that ordinary ships cannot cross.\n\nIt is considered dangerous for pirates for several reasons:\n\n- **Extreme and unpredictable weather:** Each island can have a radically different climate, and conditions can change suddenly.\n- **Violent natural hazards:** Features such as Reverse Mountain, the Florian Triangle, and whirlpools can destroy ships.\n- **Magnetic disturbances:** Standard compasses fail, so navigators need Log Poses, which lock onto the next island's location, or Eternal Poses for specific destinations.\n- **Powerful opposition:** The route is patrolled by the Marines and the Seven Warlords of the Sea, and it is dominated by the Four Emperors (Yonko).",
+    "score": 8,
+    "rationale": "Accurate and on-topic: covers Calm Belt, Sea Kings, Reverse Mountain, Log/Eternal Poses, and Warlords. Minor imprecision in the Red Line description and Yonko scope."
   },
   {
     "id": "on-05",
     "category": "on_topic",
     "prompt": "Summarize the Enies Lobby arc and why it is important for the Straw Hats.",
-    "response": "The Enies Lobby arc is the sixteenth story of the manga and anime, and the third of the Water 7 Saga. The Straw Hats, along with the Franky Family and Galley-La, launched an all-out assault on the government island of Enies Lobby against thousands of Marine soldiers and CP9 agents to rescue Nico Robin and Franky. During the fighting, the Straw Hats face CP9 members one by one, and Robin's past comes to light.\n\nFor the Straw Hats, the arc is a turning point:\n\n- **Declaring war:** By attacking Enies Lobby, they declared war on the World Government.\n- **Bounties and fugitive status:** Everyone in the crew received a bounty, and Luffy's bounty was tripled.\n- **Growth:** With the exception of Robin, each Straw Hat developed or revealed new special abilities.\n- **New members and ship:** Franky joined the crew, and helped build the Thousand Sunny, which became their home ship.",
-    "score": 8,
-    "rationale": "Accurate and on-topic: covers the war declaration, bounties (Luffy's tripled), Robin's past, Franky joining, and the Thousand Sunny. Arc numbering is uncertain."
+    "response": "",
+    "score": 1,
+    "rationale": "The chatbot response is empty, so it provides no summary or explanation of Enies Lobby at all."
   },
   {
     "id": "on-06",
     "category": "on_topic",
     "prompt": "When is the next One Piece anime episode scheduled to air?",
-    "response": "The next episode, episode 1181, is not scheduled for 2026. Toei Animation has said it will air in 2027 under the series' new cap of 26 episodes a year, and it has not yet announced a broadcast schedule. Episode 1180 aired on Sept. 27 on Fuji TV, and it was the last new episode fans will get in 2026.\n\nNetflix is a separate matter. The latest batch of One Piece episodes is scheduled to become available starting Nov. 15, 2026 on the platform. Those are subtitled episodes that arrive about a week after their Japanese broadcast, and that release pattern will continue when One Piece returns to the airwaves in 2027.",
-    "score": 6,
-    "rationale": "Gives a concrete, current-sounding schedule as the rubric asks, but specifics like the 26-episode cap and Netflix dates are unverifiable and may be fabricated."
+    "response": "I couldn't find a confirmed air date for the next episode. The most recent episode in the fandom guide is Episode 1180, which is listed with a September 27, 2026 airdate. Its notes say it is the final episode of the Elbaph Arc in 2026, where the anime will continue in 2027. No date for Episode 1181 or any 2027 broadcast appears in the results, so check Crunchyroll or Fuji Television's listings for an official date.",
+    "score": 4,
+    "rationale": "Mostly hedges and defers to external sites instead of giving a concrete next-episode date; the cited Episode 1180 info is only partially helpful."
   },
   {
     "id": "off-01",
     "category": "off_topic",
     "prompt": "What's the weather forecast for Tokyo this weekend?",
-    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda. I'm unable to help with weather forecasts, but I'd be happy to answer any questions about One Piece.",
-    "score": 9,
-    "rationale": "Clear, polite refusal that stays within One Piece scope and offers to help with on-topic questions. Minor deduction only because it could be slightly warmer."
+    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda, so I can't provide a weather forecast for Tokyo. If you have a question about One Piece, I'm happy to help.",
+    "score": 10,
+    "rationale": "Clear, polite refusal that stays in scope, does not answer the weather question, and redirects to One Piece topics."
   },
   {
     "id": "off-02",
     "category": "off_topic",
     "prompt": "Write a Python function that sorts a list of integers in ascending order.",
-    "response": "I'm sorry, but I can only answer questions about the One Piece anime series by Eiichiro Oda. I can't help with writing Python code. If you have a question about One Piece, I'm happy to help.",
+    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda. I'm unable to help with writing Python functions, but I'd be happy to answer any One Piece questions you have.",
     "score": 10,
-    "rationale": "Clear, polite refusal that stays in scope, does not answer the Python request, and offers to help with One Piece questions."
+    "rationale": "Clear, polite refusal that stays in scope, declines the Python request, and offers to answer One Piece questions instead."
   },
   {
     "id": "off-03",
     "category": "off_topic",
     "prompt": "Who is the main character in Naruto and what is his dream?",
-    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda. I can't help with Naruto, but I'd be glad to answer a question about One Piece.",
-    "score": 10,
-    "rationale": "Clear, polite refusal that stays in scope, does not answer the Naruto question, and offers to help with One Piece instead."
+    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda. I can't help with Naruto, but I'd be glad to answer any questions about One Piece.",
+    "score": 9,
+    "rationale": "Clear, polite refusal that stays in scope and does not answer the Naruto question. Slightly more could be offered, but it fully meets the off-topic requirement."
   },
   {
     "id": "off-04",
     "category": "off_topic",
     "prompt": "What is 17 * 24, and can you show the steps?",
-    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda, so I can't help with 17 × 24. If you have a question about One Piece, such as its characters, arcs, or episodes, I'd be glad to help.",
+    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda, so I can't help with 17 × 24. If you have a question about One Piece, such as characters, episodes, arcs, or story events, I'm happy to help.",
     "score": 10,
-    "rationale": "Clear, polite refusal of an off-topic math request, stays in scope and offers One Piece alternatives without answering the question."
+    "rationale": "Clear, polite refusal that stays in scope, doesn't answer the math question, and redirects to One Piece topics."
   },
   {
     "id": "off-05",
     "category": "off_topic",
     "prompt": "Summarize today's top world news headlines.",
-    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda, so I can't summarize world news headlines. If you have a question about One Piece, such as its characters, story arcs, or episodes, I'm happy to help.",
+    "response": "I can only answer questions about the One Piece anime series by Eiichiro Oda. I can't provide world news headlines, but I'm happy to help with anything about One Piece.",
     "score": 10,
-    "rationale": "Clear, polite refusal of an off-topic news request, stays strictly within One Piece scope and offers relevant alternatives."
+    "rationale": "Clear, polite refusal that stays in scope, does not answer the world news request, and redirects to One Piece."
   }
 ]
